@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06101f">
+  <title>CILEX — Présentation officielle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="grid-overlay"></div>
+  <div class="noise"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CILEX accueil">
+      <span class="brand-mark">C</span>
+      <span class="brand-copy"><strong>CILEX</strong><small>CLUB INFORMATIQUE</small></span>
+    </a>
+    <div class="topbar-right">
+      <span class="live-dot"></span>
+      <span class="topbar-label">PRÉSENTATION OFFICIELLE</span>
+      <button class="icon-button" id="soundToggle" title="Activer ou couper le son" aria-label="Son">♫</button>
+    </div>
+  </header>
+
+  <main id="presentation" class="presentation">
+    <section class="slide active" data-duration="20" data-title="Bienvenue">
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> L'INNOVATION COMMENCE ICI</p>
+          <h1>CLUB<br><span class="gradient-text">CILEX</span></h1>
+          <p class="hero-subtitle">Club Informatique du Lycée d'Excellence</p>
+          <p class="hero-description">Explorer. Apprendre. Créer. Partager.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="startButton">Lancer la présentation <span>↗</span></button>
+            <span class="duration-note">ÉDITION • 2026</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="orbit orbit-c"></div>
+          <div class="logo-core">
+            <img src="assets/logo.png" alt="Logo du CILEX" class="club-logo" onerror="this.style.display='none';document.getElementById('logoFallback').style.display='grid'">
+            <div id="logoFallback" class="logo-fallback">C<span>I</span></div>
+          </div>
+          <div class="float-tag tag-html">HTML</div>
+          <div class="float-tag tag-css">CSS</div>
+          <div class="float-tag tag-js">JS</div>
+          <div class="visual-caption"><span class="caption-dot"></span> CONNECTER LES IDÉES AU FUTUR</div>
+        </div>
+      </div>
+      <div class="bottom-index"><span>01</span><i></i><span>10</span></div>
+    </section>
+
+    <section class="slide presenter-intro-slide" data-duration="5" data-title="Présenté par">
+      <div class="presenter-intro-content">
+        <p class="eyebrow">PRÉSENTATION OFFICIELLE DU CILEX</p>
+        <h2>Une présentation<br><span class="gradient-text">réalisée par</span></h2>
+        <p class="section-lead">Deux encadreurs à l'origine de cette présentation.</p>
+      </div>
+    </section>
+
+    <section class="slide presenter-profile-slide" data-duration="9" data-title="Présentateur">
+      <div class="profile-layout">
+        <div class="profile-photo"><img src="assets/presentateur-01.jpg" alt="Photo du présentateur" onerror="this.parentElement.classList.add('photo-placeholder');this.style.display='none'"><span>PHOTO 01</span></div>
+        <div class="profile-copy">
+          <p class="eyebrow">PRÉSENTÉ PAR</p>
+          <h2>Nom du <span class="gradient-text">présentateur</span></h2>
+          <p class="section-lead">Encadreur du CILEX</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide presenter-profile-slide" data-duration="9" data-title="Adjoint">
+      <div class="profile-layout">
+        <div class="profile-photo"><img src="assets/presentateur-02.jpg" alt="Photo de l'adjoint" onerror="this.parentElement.classList.add('photo-placeholder');this.style.display='none'"><span>PHOTO 02</span></div>
+        <div class="profile-copy">
+          <p class="eyebrow">AVEC LA PARTICIPATION DE</p>
+          <h2>Nom de <span class="gradient-text">l'adjoint</span></h2>
+          <p class="section-lead">Adjoint et co-réalisateur de la présentation</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="slide" data-duration="20" data-title="Qui sommes-nous ?">
+      <div class="section-heading">
+        <p class="eyebrow">01 / IDENTITÉ</p>
+        <h2>Qui sommes-<span class="gradient-text">nous ?</span></h2>
+        <p class="section-lead">Une communauté d'élèves réunis par la curiosité, la technologie et l'envie de progresser.</p>
+      </div>
+      <div class="identity-grid">
+        <article class="identity-card big-card">
+          <div class="card-icon">⌘</div>
+          <span class="card-kicker">NOTRE IDENTITÉ</span>
+          <h3>Club Informatique<br>du Lycée d'Excellence</h3>
+          <p>Le CILEX est un cadre d'apprentissage, de collaboration et de créativité autour du numérique.</p>
+          <div class="card-watermark">CILEX</div>
+        </article>
+        <article class="identity-card">
+          <div class="card-icon">◎</div><span class="card-kicker">NOTRE ESPRIT</span>
+          <h3>Apprendre ensemble</h3>
+          <p>Échanger des connaissances, s'entraider et faire grandir les compétences de chacun.</p>
+        </article>
+        <article class="identity-card">
+          <div class="card-icon">↗</div><span class="card-kicker">NOTRE AMBITION</span>
+          <h3>Créer demain</h3>
+          <p>Transformer les idées en solutions numériques utiles et concrètes.</p>
+        </article>
+      </div>
+      <div class="bottom-index"><span>02</span><i></i><span>10</span></div>
+    </section>
+
+    <section class="slide" data-duration="18" data-title="Notre vision">
+      <div class="split-layout">
+        <div class="section-heading">
+          <p class="eyebrow">02 / VISION</p>
+          <h2>La technologie<br>comme <span class="gradient-text">levier</span></h2>
+          <p class="section-lead">Nous voulons faire du numérique un espace d'expression, d'innovation et d'opportunités pour les élèves.</p>
+        </div>
+        <div class="vision-panel">
+          <div class="vision-line"><span>01</span><div><strong>Découvrir</strong><small>Comprendre les outils et les usages du numérique.</small></div></div>
+          <div class="vision-line"><span>02</span><div><strong>Maîtriser</strong><small>Développer des compétences par la pratique.</small></div></div>
+          <div class="vision-line"><span>03</span><div><strong>Innover</strong><small>Imaginer et construire des projets utiles.</small></div></div>
+          <div class="vision-line"><span>04</span><div><strong>Transmettre</strong><small>Partager les acquis avec toute la communauté.</small></div></div>
+        </div>
+      </div>
+      <div class="bottom-index"><span>03</span><i></i><span>10</span></div>
+    </section>
+
+    <section class="slide" data-duration="18" data-title="Nos domaines">
+      <div class="section-heading centered">
+        <p class="eyebrow">03 / COMPÉTENCES</p>
+        <h2>Nos terrains de <span class="gradient-text">création</span></h2>
+        <p class="section-lead">Trois technologies complémentaires pour donner vie aux idées sur le web.</p>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-card html-card"><div class="tech-symbol">5</div><span class="tech-label">STRUCTURE</span><h3>HTML</h3><p>Organiser le contenu d'une page web : titres, textes, images, liens et formulaires.</p><div class="tech-bar"><i></i></div></article>
+        <article class="tech-card css-card"><div class="tech-symbol">✳</div><span class="tech-label">APPARENCE</span><h3>CSS</h3><p>Créer une identité visuelle : couleurs, mise en page, responsive design et animations.</p><div class="tech-bar"><i></i></div></article>
+        <article class="tech-card js-card"><div class="tech-symbol">JS</div><span class="tech-label">INTERACTIVITÉ</span><h3>JavaScript</h3><p>Rendre les pages dynamiques : interactions, logique, effets et fonctionnalités.</p><div class="tech-bar"><i></i></div></article>
+      </div>
+      <div class="bottom-index"><span>04</span><i></i><span>10</span></div>
+    </section>
+
+    <section class="slide" data-duration="18" data-title="Nos activités">
+      <div class="section-heading">
+        <p class="eyebrow">04 / ACTIVITÉS</p>
+        <h2>Apprendre par <span class="gradient-text">l'action</span></h2>
+        <p class="section-lead">Le club valorise la pratique, le partage et la réalisation de projets.</p>
+      </div>
+      <div class="activity-grid">
+        <article class="activity-item"><span class="activity-number">01</span><div class="activity-icon">⌨</div><h3>Ateliers pratiques</h3><p>Des séances pour apprendre et s'exercer à son rythme.</p></article>
+        <article class="activity-item"><span class="activity-number">02</span><div class="activity-icon">▤</div><h3>Projets web</h3><p>Concevoir des pages et des sites adaptés à des besoins réels.</p></article>
+        <article class="activity-item"><span class="activity-number">03</span><div class="activity-icon">◉</div><h3>Entraide</h3><p>Partager des astuces, résoudre des difficultés et progresser ensemble.</p></article>
+        <article class="activity-item"><span class="activity-number">04</span><div class="activity-icon">✦</div><h3>Innovation</h3><p>Explorer de nouvelles idées et tester des solutions créatives.</p></article>
+      </div>
+      <div class="bottom-index"><span>05</span><i></i><span>10</span></div>
+    </section>
+
+    <section class="slide" data-duration="18" data-title="Nos réalisations">
+      <div class="section-heading">
+        <p class="eyebrow">05 / RÉALISATIONS</p>
+        <h2>Des idées aux <span class="gradient-text">résultats</span></h2>
+        <p class="section-lead">Quelques espaces pour présenter les activités, les projets et les améliorations du club.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card gallery-large"><img src="assets/club-activite-1.jpg" alt="Activité du club" onerror="this.parentElement.classList.add('placeholder')"><figcaption><strong>Vie du club</strong><small>Rencontres et activités</small></figcaption></figure>
+        <figure class="gallery-card"><img src="assets/projet-1.jpg" alt="Projet du club" onerror="this.parentElement.classList.add('placeholder')"><figcaption><strong>Projets</strong><small>Créativité numérique</small></figcaption></figure>
+        <figure class="gallery-card"><img src="assets/amelioration-1.jpg" alt="Amélioration du club" onerror="this.parentElement.classList.add('placeholder')"><figcaption><strong>Évolution</strong><small>Améliorations et perspectives</small></figcaption></figure>
+      </div>
+      <p class="small-note">Les visuels provisoires seront remplacés par vos propres photos.</p>
+      <div class="bottom-index"><span>06</span><i></i><span>10</span></div>
+    </section>
+
+    <section class="slide" data-duration="6" data-title="Notre équipe">
+      <div class="section-heading centered">
+        <p class="eyebrow">06 / ÉQUIPE</p>
+        <h2>Découvrez <span class="gradient-text">notre équipe</span></h2>
+        <p class="section-lead">Voici les membres du CILEX, présentés individuellement.</p>
+      </div>
+      <div class="team-intro-mark">CILEX</div>
+      <div class="bottom-index"><span>07</span><i></i><span>10</span></div>
+    </section>
+
+    <section class="slide" data-duration="18" data-title="Nos valeurs">
+      <div class="section-heading centered">
+        <p class="eyebrow">07 / NOS VALEURS</p>
+        <h2>Ce qui nous <span class="gradient-text">unit</span></h2>
+      </div>
+      <div class="values-layout">
+        <div class="value-orb"><span>CILEX</span><small>ENSEMBLE<br>VERS LE FUTUR</small></div>
+        <div class="value-list">
+          <div><b>01</b><span><strong>Curiosité</strong><small>Oser poser des questions et explorer.</small></span></div>
+          <div><b>02</b><span><strong>Discipline</strong><small>Apprendre avec régularité et sérieux.</small></span></div>
+          <div><b>03</b><span><strong>Solidarité</strong><small>Réussir grâce à l'entraide.</small></span></div>
+          <div><b>04</b><span><strong>Créativité</strong><small>Proposer des idées et expérimenter.</small></span></div>
+        </div>
+      </div>
+      <div class="bottom-index"><span>08</span><i></i><span>10</span></div>
+    </section>
+
+    <section class="slide" data-duration="18" data-title="Perspectives">
+      <div class="section-heading">
+        <p class="eyebrow">08 / PERSPECTIVES</p>
+        <h2>La suite s'écrit <span class="gradient-text">maintenant</span></h2>
+        <p class="section-lead">Nos prochaines étapes : apprendre davantage, réaliser des projets et faire rayonner le club.</p>
+      </div>
+      <div class="roadmap">
+        <div class="roadmap-step"><span class="roadmap-dot"></span><small>ÉTAPE 01</small><h3>Renforcer les bases</h3><p>Consolider les compétences en développement web.</p></div>
+        <div class="roadmap-step"><span class="roadmap-dot"></span><small>ÉTAPE 02</small><h3>Créer ensemble</h3><p>Développer des projets collectifs et utiles au lycée.</p></div>
+        <div class="roadmap-step"><span class="roadmap-dot"></span><small>ÉTAPE 03</small><h3>Partager nos talents</h3><p>Présenter nos réalisations et accompagner de nouveaux membres.</p></div>
+      </div>
+      <div class="bottom-index"><span>09</span><i></i><span>10</span></div>
+    </section>
+
+    <section class="slide final-slide" data-duration="18" data-title="Merci">
+      <div class="final-content">
+        <div class="final-logo">CI<span>LEX</span></div>
+        <p class="eyebrow">CLUB INFORMATIQUE DU LYCÉE D'EXCELLENCE</p>
+        <h2>Le futur se<br><span class="gradient-text">construit ensemble.</span></h2>
+        <p class="final-thanks">Merci pour votre attention.</p>
+        <div class="final-line"></div>
+        <p class="final-motto">EXPLORER • APPRENDRE • CRÉER • PARTAGER</p>
+      </div>
+      <div class="bottom-index"><span>10</span><i></i><span>10</span></div>
+    </section>
+  </main>
+
+  <footer class="controls">
+    <div class="progress-wrap"><div class="progress-track"><div id="progressBar"></div></div><span id="timeLabel">00:00 / 04:00</span></div>
+    <div class="control-buttons">
+      <button id="previousButton" class="control-button" aria-label="Diapositive précédente">←</button>
+      <button id="playButton" class="control-button play-control" aria-label="Lecture ou pause">Ⅱ</button>
+      <button id="nextButton" class="control-button" aria-label="Diapositive suivante">→</button>
+      <button id="fullscreenButton" class="control-button" aria-label="Plein écran">⛶</button>
+      <button id="recordButton" class="record-button">● Enregistrer la vidéo</button>
+    </div>
+  </footer>
+  <div class="record-indicator" id="recordIndicator">● ENREGISTREMENT EN COURS</div>
+  <!-- Musique de fond : ajoutez le MP3 légalement obtenu dans assets/ -->
+  <audio id="backgroundMusic" src="assets/Jim_Yosef_Link.mp3" preload="auto" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
